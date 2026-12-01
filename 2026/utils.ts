@@ -8,3 +8,7 @@ export async function readInput(path = inputFile) {
     console.error("Error reading file:", error);
   }
 }
+
+export function parseList(text: string) {
+  return text.split("\n");
+}
